@@ -2,7 +2,7 @@ Micro-Volunteer Match
 
 A volunteer-matching platform that connects people with short, community tasks based on their interests and skills. Organizers post tasks, volunteers get a ranked list of the best matches, and every completed task earns recognition through contribution counts, ratings, and badges.
 
-🔗 Live app: mirco-volunteer-match-2.onrender.com
+🔗 Live app: https://mirco-volunteer-match-2.onrender.com/
 
 Hosted on Render. If the app has been idle, the first request may take a little while to wake up.
 
